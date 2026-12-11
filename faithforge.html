@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faithforge | Bernadette Atong</title>
+  <meta name="description" content="Faithforge Technologies & Consulting LLC and Faithforge Academy, founded by Bernadette Atong.">
+  <meta property="og:title" content="Faithforge | Bernadette Atong">
+  <meta property="og:description" content="Faithforge Technologies & Consulting LLC and Faithforge Academy, founded by Bernadette Atong.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Bernadette Atong <span>Technology · Research · Leadership</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="professional-work.html">Professional Work</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="faithforge.html" aria-current="page">Faithforge</a></li>
+          <li><a href="teaching-speaking.html">Teaching &amp; Speaking</a></li>
+          <li><a href="writing-resources.html">Writing &amp; Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow">Faithforge</p>
+        <h1>Consulting services and practical learning</h1>
+        <p>Faithforge is the business and learning platform through which I turn technology, project management, governance, and business transformation experience into consulting services and practical educational resources.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="grid grid-2">
+          <article class="card">
+            <span class="tag">Advisory &amp; consulting</span>
+            <h3>Faithforge Technologies &amp; Consulting LLC</h3>
+            <p>Faithforge Technologies &amp; Consulting helps organizations strengthen their ability to plan and deliver complex initiatives.</p>
+            <ul>
+              <li>PMO and portfolio management</li>
+              <li>Governance, risk, and compliance</li>
+              <li>Systems integration</li>
+              <li>Data and automation</li>
+              <li>Business strategy</li>
+            </ul>
+          </article>
+          <article class="card" id="academy">
+            <span class="tag orange">Courses &amp; learning</span>
+            <h3>Faithforge Academy</h3>
+            <p>Faithforge Academy develops practical learning experiences for professionals and organizations seeking to improve project delivery, governance, and technology leadership.</p>
+            <ul>
+              <li>PMO design and governance</li>
+              <li>Project recovery</li>
+              <li>Project and portfolio leadership</li>
+              <li>Technology transformation</li>
+              <li>Practical AI use for business teams</li>
+              <li>Consulting methods and client delivery</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <h2>Featured courses</h2>
+        <!-- Change "In development" to "Available now" and add an enrollment link when a course is live. -->
+        <div class="grid grid-2">
+          <article class="card plain">
+            <span class="tag">In development</span>
+            <h3>PMO Blueprint™</h3>
+            <p>A structured approach to designing a PMO that supports delivery teams and executive decision-making.</p>
+          </article>
+          <article class="card plain">
+            <span class="tag">In development</span>
+            <h3>Project Rescue Masterclass</h3>
+            <p>Practical methods for restoring clarity, ownership, and momentum to troubled projects.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="callout">
+          <p><strong>Faithforge Technologies &amp; Consulting</strong> provides advisory and consulting services. <strong>Faithforge Academy</strong> offers courses, learning resources, and professional development.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap">
+        <h2>Work with Faithforge</h2>
+        <p>Discuss a PMO, governance, or technology transformation need, or explore Faithforge Academy courses and resources.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="contact.html">Discuss a consulting need</a>
+          <a class="btn btn-ghost" href="contact.html">Ask about courses</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Bernadette Atong · Faithforge Technologies &amp; Consulting LLC</p>
+      <p><a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a> · <a href="https://www.linkedin.com/in/your-profile">LinkedIn</a></p>
+    </div>
+  </footer>
+  <script>
+    const t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+    t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
