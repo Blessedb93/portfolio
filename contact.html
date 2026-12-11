@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Bernadette Atong</title>
+  <meta name="description" content="Contact Bernadette Atong about consulting, teaching, speaking, research, or Faithforge Academy.">
+  <meta property="og:title" content="Contact | Bernadette Atong">
+  <meta property="og:description" content="Contact Bernadette Atong about consulting, teaching, speaking, research, or Faithforge Academy.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Bernadette Atong <span>Technology · Research · Leadership</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="professional-work.html">Professional Work</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="faithforge.html">Faithforge</a></li>
+          <li><a href="teaching-speaking.html">Teaching &amp; Speaking</a></li>
+          <li><a href="writing-resources.html">Writing &amp; Resources</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h1>Let’s start a conversation</h1>
+        <p>The easiest way to reach me is by email. Let me know what you’d like to discuss and I’ll get back to you.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="btn-row" style="margin:0 0 2.5rem">
+          <a class="btn btn-primary" href="mailto:hello@yourdomain.com">Email hello@yourdomain.com</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/your-profile">Connect on LinkedIn</a>
+        </div>
+        <h2>How I can help</h2>
+        <ul class="contact-list">
+          <li><strong>Consulting</strong>Discuss a PMO, governance, or technology transformation need.</li>
+          <li><strong>Academic partners</strong>Explore a curriculum or guest lecture partnership.</li>
+          <li><strong>Community colleges</strong>Contact me about teaching opportunities in technology and project management.</li>
+          <li><strong>Event organizers</strong>Invite me to speak at your forum or conference.</li>
+          <li><strong>Researchers</strong>Connect about PQC migration readiness in healthcare.</li>
+          <li><strong>Learners</strong>Explore Faithforge Academy courses and resources.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Bernadette Atong · Faithforge Technologies &amp; Consulting LLC</p>
+      <p><a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a> · <a href="https://www.linkedin.com/in/your-profile">LinkedIn</a></p>
+    </div>
+  </footer>
+  <script>
+    const t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+    t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
