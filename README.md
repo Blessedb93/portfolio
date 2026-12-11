@@ -8,6 +8,7 @@ I work across technology transformation, project and portfolio management, gover
 
 - **Email:** bernedette.atong@faithforgetech.com
 - **LinkedIn:** https://www.linkedin.com/in/bernedette-e-atong-3813103b5
+- **Book a call:** https://calendly.com/bernedette-atong-faithforgetech/30min
 - **Faithforge Academy courses:** https://faithforgeacademy.thinkific.com/collections
 
 ---
@@ -27,7 +28,11 @@ I work across technology transformation, project and portfolio management, gover
 ├── faithforge.html                   Faithforge Consulting and Academy courses
 ├── teaching-speaking.html            Teaching & Speaking
 ├── writing-resources.html            Resources
-├── contact.html                      Contact
+├── contact.html                      Contact (form + Calendly booking)
+├── thanks.html                       Shown after the contact form is sent
+├── 404.html                          Page-not-found page
+├── sitemap.xml, robots.txt           Search engine files
+├── api/og.js, package.json           Generates the link-preview image
 ├── vercel.json                       Clean URLs (/about instead of /about.html)
 └── assets/
     ├── styles.css                    Colors: navy, burnt orange, ivory
