@@ -32,14 +32,15 @@ I work across technology transformation, project and portfolio management, gover
 └── assets/
     ├── styles.css                    Colors: navy, burnt orange, ivory
     ├── favicon.svg
-    └── Headshot.jpeg
+    ├── Headshot.jpeg
+    └── Bernedette_Atong_Resume 1.docx  Résumé (linked from the About page)
 ```
 
 ## Still to add
 
 | What | Where |
 |---|---|
-| Résumé | Upload `assets/Bernadette-Atong-Resume.pdf` (linked from the About page) |
+| PDF résumé (optional) | Upload a PDF to `assets/` and update the About page's download link |
 | Teaching subjects | In `teaching-speaking.html`, keep only courses you feel prepared to teach |
 
 ## Editing and deployment
