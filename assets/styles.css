@@ -69,7 +69,7 @@ a:hover { color: var(--orange); }
 .site-nav a[aria-current="page"] { color: #fff; box-shadow: inset 0 -2px 0 var(--orange); border-radius: 0; }
 
 @media (max-width: 1440px) { .brand span { display: none; } }
-@media (max-width: 1100px) {
+@media (max-width: 1180px) {
   .nav-toggle { display: inline-block; }
   .site-nav { display: none; width: 100%; padding-bottom: 1rem; }
   .site-nav.open { display: block; }
@@ -203,3 +203,12 @@ h3 { color: var(--navy); font-size: 1.15rem; margin: 0 0 .5rem; line-height: 1.3
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
 .site-footer a { color: #f0a273; }
 .site-footer p { margin: 0; }
+
+/* Tables */
+.table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
+table { width: 100%; border-collapse: collapse; font-size: .98rem; }
+th, td { text-align: left; padding: .85rem 1.1rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--navy); color: #fff; font-weight: 600; }
+td:first-child { font-weight: 600; color: var(--navy); width: 32%; }
+tbody tr:last-child td { border-bottom: none; }
+.steps li p { color: var(--ink); }
