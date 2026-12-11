@@ -146,31 +146,59 @@
       <div class="wrap">
         <p class="eyebrow" id="ws4" style="color:var(--orange-dark);scroll-margin-top:90px">Workstream 4</p>
         <h2>Funds and Grants Management</h2>
-        <p class="section-intro"><strong style="color:var(--navy)">Supporting financial oversight of funded programs.</strong> I lead and coordinate initiatives involving funds management, grants management, compliance tracking, and reporting, connecting funding and grant information with project, finance, and operational processes.</p>
-        <div class="grid grid-2">
-          <article class="card">
-            <h3>Work and responsibilities</h3>
-            <ul>
-              <li>Coordinated SAP Funds Management and Grants Management workstreams.</li>
-              <li>Supported planning and delivery for fund allocation, reversals, adjustments, billing, and compliance tracking.</li>
-              <li>Managed requirements, decisions, risks, schedule dependencies, testing, and business validation.</li>
-              <li>Coordinated delivery of grant-compliance tracking and reporting on SAP BTP, including visibility into upcoming and overdue deliverables.</li>
-              <li>Supported data validation and reconciliation across fund and grant records, financial systems, and source information.</li>
-              <li>Helped manage dependencies involving SAP, reporting platforms, document systems, security, architecture, and business teams.</li>
-              <li>Provided leadership reporting on delivery progress, risks, funding dependencies, decisions, and next steps.</li>
-            </ul>
-          </article>
-          <article class="card">
-            <h3>Systems and project materials</h3>
-            <p>SAP Funds Management and Grants Management, SAP BTP for grant-compliance tracking and reporting, BPC/BW, AIMS, grant-compliance tracking, reporting, document workflows, requirements, test scenarios, reconciliation evidence, and risk and decision logs.</p>
-            <h3 style="margin-top:1.25rem">Value supported</h3>
-            <p>Better visibility into funded programs, more coordinated grant and finance processes, and clearer tracking of compliance deliverables and follow-up.</p>
-          </article>
+        <p class="section-intro"><strong style="color:var(--navy)">Designing and implementing SAP Funds and Grants Management with grant-compliance tracking on SAP BTP.</strong> I lead the technical delivery of this workstream end to end, from requirements and current-state mapping through future-state design, architecture review, implementation, and ongoing support.</p>
+        <ol class="steps">
+          <li>
+            <strong>Requirements</strong>
+            <p style="margin:.35rem 0 0">Gathered and traced functional and technical requirements for funds and grants processing: fund allocation, reversals and adjustments, grant billing, compliance deliverables, reporting, security roles, and integration points. Requirements were tied to accountable business owners and acceptance criteria.</p>
+          </li>
+          <li>
+            <strong>Current-state mapping</strong>
+            <p style="margin:.35rem 0 0">Mapped how funding and grant information moved across SAP, reporting platforms, document systems, AIMS, and manual workarounds, documenting data sources, handoffs, reconciliation points, and gaps in compliance visibility.</p>
+          </li>
+          <li>
+            <strong>Future-state design</strong>
+            <p style="margin:.35rem 0 0">Defined the target process and data flow: how SAP Funds Management and Grants Management connect to finance postings, how grant-compliance tracking and reporting run on SAP BTP, and how BPC/BW and downstream reporting consume fund and grant data.</p>
+          </li>
+          <li>
+            <strong>Architecture review</strong>
+            <p style="margin:.35rem 0 0">Took the proposed design through enterprise architecture and cybersecurity review, covering integration patterns, data ownership, security and role design, and dependencies on SAP, BTP, reporting, and document platforms.</p>
+          </li>
+          <li>
+            <strong>Key design decisions</strong>
+            <p style="margin:.35rem 0 0">Facilitated and documented design decisions with business, technology, and architecture stakeholders, including where compliance tracking should live, how fund and grant records reconcile to financial systems, and how reporting is sourced. Each decision was recorded with its rationale and impacts.</p>
+          </li>
+          <li>
+            <strong>Implementation</strong>
+            <p style="margin:.35rem 0 0">Coordinated build, SIT, UAT, data validation, and reconciliation across fund and grant records, financial systems, and source information; managed defects, cutover, go/no-go readiness, and go-live.</p>
+          </li>
+          <li>
+            <strong>Ongoing support</strong>
+            <p style="margin:.35rem 0 0">Supporting stabilization and continuous improvement after go-live: triaging issues, managing enhancement requests, monitoring compliance reporting, and keeping business, technology, and architecture teams aligned on changes.</p>
+          </li>
+        </ol>
+        <h3 style="margin:2.5rem 0 1rem">Technical landscape</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Component</th><th scope="col">Role in the solution</th></tr></thead>
+              <tbody>
+              <tr><td>SAP Funds Management</td><td>Fund structures, budget availability, allocations, reversals, and adjustments</td></tr>
+              <tr><td>SAP Grants Management</td><td>Grant master data, sponsored billing, and grant-level financial tracking</td></tr>
+              <tr><td>SAP BTP</td><td>Grant-compliance tracking and reporting, including upcoming and overdue deliverables</td></tr>
+              <tr><td>BPC/BW</td><td>Planning and reporting on fund and grant data</td></tr>
+              <tr><td>AIMS</td><td>Connected source information for funded programs</td></tr>
+              <tr><td>Document systems</td><td>Workflows and evidence supporting grant compliance</td></tr>
+              <tr><td>Security and architecture</td><td>Role design, integration patterns, and enterprise architecture and cybersecurity review</td></tr>
+              </tbody>
+            </table>
+          </div>
+        <div class="callout" style="margin-top:2rem">
+          <p><strong>Project materials:</strong> requirements and traceability, current- and future-state process and data maps, architecture review materials, design decision log, test scenarios, reconciliation evidence, cutover plans, and risk and issue logs.</p>
         </div>
       </div>
     </section>
 
-    <section>
+    <section class="alt">
       <div class="wrap">
         <h2>Delivery approach across the portfolio</h2>
         <ul class="checklist">
@@ -185,7 +213,7 @@
       </div>
     </section>
 
-    <section class="alt">
+    <section>
       <div class="wrap prose">
         <h2>My contribution</h2>
         <p>I lead a multimillion-dollar enterprise portfolio spanning risk management and reporting; SAP Accounts Payable, Accounts Receivable, and Corporate Accounting modernization; account reconciliation; and funds and grants management.</p>
