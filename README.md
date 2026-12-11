@@ -52,6 +52,8 @@ I work across technology transformation, project and portfolio management, gover
 
 A plain HTML/CSS site with no build step, deployed for free on Vercel (Hobby plan). Every commit to `main` redeploys the site automatically within seconds.
 
+Visitor statistics are available in Vercel under **Project → Analytics** (Vercel Web Analytics, free on the Hobby plan). Contact-form messages are delivered by FormSubmit to bernedette.atong@faithforgetech.com.
+
 To edit a page, open the file on GitHub, click the pencil icon, make your change, and commit.
 
 ## Keep it credible
