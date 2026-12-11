@@ -1,52 +1,52 @@
 # Bernadette Atong — Portfolio Website
 
+**Live site:** https://bernedette-atong-portfolio.vercel.app
+
 Technology transformation leader | PMO and project management | Doctoral researcher | Founder, Faithforge
 
 I work across technology transformation, project and portfolio management, governance, systems integration, and business improvement. I am pursuing doctoral research on post-quantum cryptography migration readiness in U.S. healthcare organizations, with a focus on governance and vendor dependencies.
 
-**Current interests:** PMO and project management curriculum, community college technology education, university partnerships, and speaking on technology leadership and organizational readiness.
+- **Email:** bernedette.atong@faithforgetech.com
+- **LinkedIn:** https://www.linkedin.com/in/bernedette-e-atong-3813103b5
+- **Faithforge Academy courses:** https://faithforgeacademy.thinkific.com/collections
 
 ---
 
-## About this repository
-
-A plain HTML/CSS site with no build step and no dependencies, deployed for free on Vercel.
+## Site pages
 
 ```text
-├── index.html                Home
-├── about.html                About
-├── professional-work.html    Professional Work
-├── research.html             Research
-├── faithforge.html           Faithforge
-├── teaching-speaking.html    Teaching & Speaking
-├── writing-resources.html    Writing & Resources
-├── contact.html              Contact
-├── vercel.json               Clean URLs (/about instead of /about.html)
+├── index.html                        Home (with headshot)
+├── about.html                        About
+├── professional-work.html            Professional Work
+├── case-studies.html                 Case Studies overview
+│   ├── case-rail-finance.html        Enterprise Finance, Risk, and Grants Transformation
+│   ├── case-healthcare-contracts.html Finance Contract Management Transformation
+│   ├── case-oracle-erp.html          Interregional Oracle ERP Integration
+│   └── case-cohort-data.html         Cohort Data Research and Verification
+├── research.html                     Research (PQC readiness in healthcare)
+├── faithforge.html                   Faithforge Consulting and Academy courses
+├── teaching-speaking.html            Teaching & Speaking
+├── writing-resources.html            Resources
+├── contact.html                      Contact
+├── vercel.json                       Clean URLs (/about instead of /about.html)
 └── assets/
-    ├── styles.css            Colors: navy, burnt orange, ivory
-    └── favicon.svg
+    ├── styles.css                    Colors: navy, burnt orange, ivory
+    ├── favicon.svg
+    └── Headshot.jpeg
 ```
 
-## Before you launch — fill in these placeholders
+## Still to add
 
 | What | Where |
 |---|---|
-| Professional email | Search every `.html` file for `hello@yourdomain.com` and replace it |
-| LinkedIn URL | Search for `linkedin.com/in/your-profile` and replace it |
-| Headshot | Save your photo as `assets/headshot.jpg`, then follow the comment in `index.html` |
 | Résumé | Upload `assets/Bernadette-Atong-Resume.pdf` (linked from the About page) |
-| Course status | In `faithforge.html`, change "In development" to "Available now" when a course is live |
 | Teaching subjects | In `teaching-speaking.html`, keep only courses you feel prepared to teach |
 
-Tip: GitHub's web editor lets you edit any file by clicking it, then the pencil icon. Vercel redeploys automatically after each commit.
+## Editing and deployment
 
-## Deploy on Vercel (free)
+A plain HTML/CSS site with no build step, deployed for free on Vercel (Hobby plan). Every commit to `main` redeploys the site automatically within seconds.
 
-1. Push this folder to a GitHub repository (public or private).
-2. Sign in at vercel.com with your GitHub account (Hobby plan is free).
-3. Click **Add New → Project**, choose this repository, and click **Import**.
-4. Leave Framework Preset as **Other** and the build settings empty. Click **Deploy**.
-5. Your site will be live at `your-project.vercel.app`. To use a custom domain, go to **Project → Settings → Domains**.
+To edit a page, open the file on GitHub, click the pencil icon, make your change, and commit.
 
 ## Keep it credible
 
